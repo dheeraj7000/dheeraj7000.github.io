@@ -4,19 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0b0e14">
-    <title>Dheeraj Kumar — ML Research Engineer</title>
-    <meta name="description" content="Dheeraj Kumar — ML Research Engineer working on agentic systems, LLM orchestration, knowledge graphs, and AI security. MS CS @ Arizona State University.">
+    <title>Dheeraj Kumar — Forward Deployed Engineer</title>
+    <meta name="description" content="Dheeraj Kumar is a Forward Deployed Engineer building and integrating reliable AI systems around real-world workflows.">
     <meta name="author" content="Dheeraj Kumar">
     <link rel="canonical" href="https://dheeraj7000.github.io/">
 
     <meta property="og:type" content="profile">
     <meta property="og:url" content="https://dheeraj7000.github.io/">
-    <meta property="og:title" content="Dheeraj Kumar — ML Research Engineer">
-    <meta property="og:description" content="Agentic systems, LLM orchestration, knowledge graphs, and AI security. Selected work, open-source contributions, and publications.">
+    <meta property="og:title" content="Dheeraj Kumar — Forward Deployed Engineer">
+    <meta property="og:description" content="Building and integrating reliable AI systems around real-world workflows. Selected systems, open-source contributions, and research.">
     <meta property="og:site_name" content="Dheeraj Kumar">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Dheeraj Kumar — ML Research Engineer">
-    <meta name="twitter:description" content="Agentic systems, LLM orchestration, knowledge graphs, and AI security.">
+    <meta name="twitter:title" content="Dheeraj Kumar — Forward Deployed Engineer">
+    <meta name="twitter:description" content="Building and integrating reliable AI systems around real-world workflows.">
 
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0e14'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='16' font-weight='700' text-anchor='middle' fill='%237c9cff'%3EDK%3C/text%3E%3C/svg%3E">
 
@@ -30,11 +30,11 @@
       "@type": "Person",
       "name": "Dheeraj Kumar",
       "url": "https://dheeraj7000.github.io/",
-      "jobTitle": "ML Research Engineer",
+      "jobTitle": "Forward Deployed Engineer",
       "email": "mailto:dkumar70@asu.edu",
       "address": { "@type": "PostalAddress", "addressLocality": "Tempe", "addressRegion": "AZ", "addressCountry": "US" },
       "alumniOf": { "@type": "CollegeOrUniversity", "name": "Arizona State University" },
-      "knowsAbout": ["Agentic AI systems", "LLM orchestration", "Graph neural networks", "Retrieval-augmented generation", "Knowledge graphs", "AI security"],
+      "knowsAbout": ["AI system integration", "Workflow automation", "Agent observability and evaluation", "Agentic AI systems", "LLM orchestration", "Graph neural networks", "Retrieval-augmented generation", "Knowledge graphs", "AI security"],
       "sameAs": [
         "https://github.com/dheeraj7000",
         "https://linkedin.com/in/dheeraj-k-232a6a235"
@@ -256,9 +256,18 @@
         .subtitle {
             font-size: 1.05rem;
             color: var(--text-secondary);
-            margin-bottom: var(--space-xl);
+            margin-bottom: var(--space-md);
             max-width: 56ch;
             animation-delay: 0.14s;
+        }
+
+        .hero-note {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            line-height: 1.7;
+            max-width: 62ch;
+            margin-bottom: var(--space-xl);
+            animation-delay: 0.18s;
         }
 
         .links {
@@ -266,7 +275,7 @@
             flex-wrap: wrap;
             column-gap: var(--space-lg);
             row-gap: var(--space-sm);
-            animation-delay: 0.2s;
+            animation-delay: 0.22s;
         }
 
         .links a {
@@ -479,6 +488,26 @@
             margin-bottom: var(--space-xs);
         }
 
+        .repo-status {
+            margin: calc(var(--space-xl) * -1) 0 var(--space-md);
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            letter-spacing: 0.06em;
+            color: var(--text-muted);
+        }
+
+        .repo-list .entry { grid-template-columns: 2.2rem minmax(0, 1fr) auto; }
+        .repo-list .entry-title { margin-bottom: var(--space-2xs); }
+        .repo-list .entry p { font-size: 0.86rem; }
+        .repo-updated {
+            padding-top: 3px;
+            font-family: var(--font-mono);
+            font-size: 0.62rem;
+            letter-spacing: 0.04em;
+            color: var(--text-muted);
+            white-space: nowrap;
+        }
+
         /* Footer */
         footer {
             padding: var(--space-xl) 0 var(--space-3xl);
@@ -511,10 +540,11 @@
             .layout { padding: 0 var(--space-lg); }
             .rail { margin: 0 calc(var(--space-lg) * -1); padding: var(--space-md) var(--space-lg); }
             .hero { padding: var(--space-2xl) 0 var(--space-xl); }
-            /* the availability list is long — tighten it rather than let it run to three lines */
             .status { font-size: 0.66rem; letter-spacing: 0.05em; }
             .entry { grid-template-columns: 1.6rem 1fr; gap: var(--space-md); }
             .entry:hover { margin: 0 calc(var(--space-md) * -1); padding-left: var(--space-md); padding-right: var(--space-md); }
+            .repo-list .entry { grid-template-columns: 1.6rem minmax(0, 1fr); }
+            .repo-updated { grid-column: 2; padding-top: 0; }
             .section-head { flex-wrap: wrap; }
             .section-head .count { margin-left: 0; flex-basis: 100%; }
             footer .footer-row { flex-direction: column; }
@@ -536,16 +566,18 @@
     <div class="layout">
         <nav class="rail" aria-label="Section index">
             <a href="#about"><span class="idx">01</span>About</a>
-            <a href="#projects"><span class="idx">02</span>Selected&nbsp;Work</a>
-            <a href="#open-source"><span class="idx">03</span>Open&nbsp;Source</a>
-            <a href="#publications"><span class="idx">04</span>Publications</a>
+            <a href="#recent"><span class="idx">02</span>Recent&nbsp;builds</a>
+            <a href="#projects"><span class="idx">03</span>Selected&nbsp;work</a>
+            <a href="#open-source"><span class="idx">04</span>Open&nbsp;source</a>
+            <a href="#publications"><span class="idx">05</span>Publications</a>
         </nav>
 
         <div>
             <header class="hero">
-                <p class="status rise"><span class="dot"></span>Open to full-time · part-time · contract · projects · open-source collaboration</p>
+                <p class="status rise"><span class="dot"></span>Open to Forward Deployed Engineer opportunities</p>
                 <h1 class="rise">Dheeraj Kumar</h1>
-                <p class="subtitle rise">ML Research Engineer · Agentic Systems · MS CS @ Arizona State University</p>
+                <p class="subtitle rise">Forward Deployed Engineer · Applied AI · Systems integration</p>
+                <p class="hero-note rise">I turn hard-to-automate workflows into useful AI systems—integrated with the tools people already use, observable in production, and designed with clear human control.</p>
                 <div class="links rise">
                     <a href="Dheeraj_Kumar_Resume.pdf" download="Dheeraj_Kumar_Resume.pdf" aria-label="Download résumé (PDF)">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
@@ -574,27 +606,27 @@
                 <section id="about" class="about">
                     <div class="section-head"><span class="num">01</span><h2>About</h2></div>
                     <p>
-                        I build agentic AI systems and the infrastructure that keeps them honest — graph neural networks,
-                        LLM agent architectures, multi-agent orchestration, evaluation harnesses, and AI security.
-                        Most of my work sits at the seam between a model and a production system: policy layers, provenance,
-                        trust scoring, and evaluation gates.
+                        I work at the boundary between a user's problem and the system that solves it: understanding the workflow,
+                        choosing where AI helps, integrating with existing tools, then measuring whether the result is reliable.
+                        My projects span agent runtimes, computer-use automation, evaluation, and operational guardrails.
                     </p>
                     <p>
-                        Currently an M.S. Computer Science candidate at Arizona State University (Dec 2026), with papers on
-                        arXiv and ResearchGate and merged security contributions to open-source agent infrastructure.
+                        I bring an ML engineering and research background, including production-minded APIs, graph-based systems,
+                        and a merged security contribution to open-source agent infrastructure. M.S. Computer Science candidate
+                        at Arizona State University, expected Dec 2026.
                     </p>
                     <dl class="readout">
                         <div>
-                            <dt>Focus</dt>
-                            <dd>Agentic systems, LLM orchestration, RAG &amp; knowledge graphs, AI security</dd>
+                            <dt>Field work</dt>
+                            <dd>Workflow discovery, prototyping, system integration, operator feedback</dd>
                         </div>
                         <div>
                             <dt>Languages</dt>
-                            <dd>Python, Go, TypeScript, SQL</dd>
+                            <dd>Python, Rust, SQL, JavaScript / TypeScript</dd>
                         </div>
                         <div>
-                            <dt>Stack</dt>
-                            <dd>PyTorch, PyTorch Geometric, FastAPI, MCP, Playwright, Postgres, Docker</dd>
+                            <dt>Delivery stack</dt>
+                            <dd>FastAPI, REST, MCP, Playwright, Docker, Redis, OpenTelemetry</dd>
                         </div>
                         <div>
                             <dt>Based in</dt>
@@ -603,26 +635,79 @@
                     </dl>
                 </section>
 
+                <section id="recent">
+                    <div class="section-head">
+                        <span class="num">02</span><h2>Recent builds</h2>
+                        <span class="count">Live from GitHub · sorted by latest push</span>
+                    </div>
+                    <p class="repo-status" id="repo-status" aria-live="polite">Showing recent public repositories.</p>
+                    <ul class="manifest repo-list" id="recent-repos" aria-label="Recent public GitHub repositories">
+                        <li class="entry">
+                            <span class="idx">01</span>
+                            <div class="entry-body">
+                                <div class="entry-title"><h3>Graph-based fraud detection</h3></div>
+                                <p>Transaction-risk modeling with temporal and account-graph features; an interactive Streamlit results explorer.</p>
+                                <div class="entry-links"><a class="lnk" href="https://github.com/dheeraj7000/graph-based-fraud-detection" target="_blank" rel="noopener">Repository<span class="ext" aria-hidden="true">↗</span></a></div>
+                            </div>
+                            <span class="repo-updated">PUSHED NOV 26, 2026</span>
+                        </li>
+                        <li class="entry">
+                            <span class="idx">02</span>
+                            <div class="entry-body">
+                                <div class="entry-title"><h3>AgentProof</h3></div>
+                                <p>Policy checks and tamper-evident proof receipts for AI-agent actions.</p>
+                                <div class="entry-links"><a class="lnk" href="https://github.com/dheeraj7000/trusted-ai" target="_blank" rel="noopener">Repository<span class="ext" aria-hidden="true">↗</span></a></div>
+                            </div>
+                            <span class="repo-updated">PUSHED NOV 23, 2026</span>
+                        </li>
+                        <li class="entry">
+                            <span class="idx">03</span>
+                            <div class="entry-body">
+                                <div class="entry-title"><h3>Caliber</h3></div>
+                                <p>Evaluation contracts and calibrated decision-model experiments for machine-facing decisions.</p>
+                                <div class="entry-links"><a class="lnk" href="https://github.com/dheeraj7000/caliber" target="_blank" rel="noopener">Repository<span class="ext" aria-hidden="true">↗</span></a></div>
+                            </div>
+                            <span class="repo-updated">PUSHED NOV 11, 2026</span>
+                        </li>
+                        <li class="entry">
+                            <span class="idx">04</span>
+                            <div class="entry-body">
+                                <div class="entry-title"><h3>GraphGuard</h3></div>
+                                <p>Research testbed for early warning of unsafe long-horizon agent behavior from partial execution graphs.</p>
+                                <div class="entry-links"><a class="lnk" href="https://github.com/dheeraj7000/detect-unsafe-agent-trajectories" target="_blank" rel="noopener">Repository<span class="ext" aria-hidden="true">↗</span></a></div>
+                            </div>
+                            <span class="repo-updated">PUSHED OCT 27, 2026</span>
+                        </li>
+                        <li class="entry">
+                            <span class="idx">05</span>
+                            <div class="entry-body">
+                                <div class="entry-title"><h3>Box-Code</h3></div>
+                                <p>A sandboxed software-engineering agent experiment.</p>
+                                <div class="entry-links"><a class="lnk" href="https://github.com/dheeraj7000/box-code" target="_blank" rel="noopener">Repository<span class="ext" aria-hidden="true">↗</span></a></div>
+                            </div>
+                            <span class="repo-updated">PUSHED OCT 14, 2026</span>
+                        </li>
+                    </ul>
+                </section>
+
                 <section id="projects">
                     <div class="section-head">
-                        <span class="num">02</span><h2>Selected Work</h2>
-                        <span class="count">10 entries · live demos marked</span>
+                        <span class="num">03</span><h2>Selected Work</h2>
+                        <span class="count">Applied systems · integration · reliability</span>
                     </div>
                     <ul class="manifest">
                         <li class="entry">
                             <span class="idx">01</span>
                             <div class="entry-body">
-                                <div class="entry-title"><h3>OntoRAG</h3><span class="meta">RAG · <span class="on">Live</span></span></div>
-                                <div class="tech">Python · FastAPI · PyTorch Geometric · React</div>
+                                <div class="entry-title"><h3>Computer-Use Automation</h3><span class="meta">Workflow automation</span></div>
+                                <div class="tech">Python · Playwright · FastAPI · Docker</div>
                                 <p>
-                                    Retrieval-augmented generation grounded in a domain ontology. A graph neural network scores
-                                    fact trustworthiness, hallucinations are caught by cross-checking answers against the knowledge
-                                    graph, and every response is explained through provenance visualization. A two-tier LLM router
-                                    (fast / smart / offline fallback) runs the whole stack on free tiers at $0 a month.
+                                    Turns a user's goal into a recorded workflow: an LLM discovers the steps in a legacy banking UI,
+                                    then a deterministic replay engine runs the typed, versioned flow without an LLM. Includes an
+                                    agent-invocable API, operator review, and explicit handling for business errors and timeouts.
                                 </p>
                                 <div class="entry-links">
-                                    <a class="lnk lnk-live" href="https://ontorag.duckdns.org/" target="_blank" rel="noopener"><span class="live-dot" aria-hidden="true"></span>Live demo<span class="ext" aria-hidden="true">↗</span></a>
-                                    <a class="lnk" href="https://github.com/dheeraj7000/ontorag" target="_blank" rel="noopener">Source<span class="ext" aria-hidden="true">↗</span></a>
+                                    <a class="lnk" href="https://github.com/dheeraj7000/interfaceai-takehome" target="_blank" rel="noopener">Source<span class="ext" aria-hidden="true">↗</span></a>
                                 </div>
                             </div>
                         </li>
@@ -630,17 +715,15 @@
                         <li class="entry">
                             <span class="idx">02</span>
                             <div class="entry-body">
-                                <div class="entry-title"><h3>Experience Engine</h3><span class="meta">Agents · <span class="on">Live</span></span></div>
-                                <div class="tech">Python · Continual Learning · LLM Agents</div>
+                                <div class="entry-title"><h3>DeployOS</h3><span class="meta">Agent operations</span></div>
+                                <div class="tech">Python · Temporal · MCP · OpenTelemetry</div>
                                 <p>
-                                    A continual-learning layer that turns agent trajectories into validated, reusable competence
-                                    rather than merely retrievable memory. Implements a typed experience → skill → policy promotion
-                                    ladder with validation-gated promotion, causal failure diagnosis, and adversarial safety gates.
-                                    187 tests, all seven design phases complete.
+                                    Production infrastructure for reliable AI agents: durable workflows, deterministic
+                                    execute/review/reject policies, human approvals bound to exact action parameters, replay,
+                                    observability, and failure-injection scenarios.
                                 </p>
                                 <div class="entry-links">
-                                    <a class="lnk lnk-live" href="https://dheeraj7000.github.io/experience-engine/" target="_blank" rel="noopener"><span class="live-dot" aria-hidden="true"></span>Live demo<span class="ext" aria-hidden="true">↗</span></a>
-                                    <a class="lnk" href="https://github.com/dheeraj7000/experience-engine" target="_blank" rel="noopener">Source<span class="ext" aria-hidden="true">↗</span></a>
+                                    <a class="lnk" href="https://github.com/dheeraj7000/deployos" target="_blank" rel="noopener">Source<span class="ext" aria-hidden="true">↗</span></a>
                                 </div>
                             </div>
                         </li>
@@ -648,16 +731,15 @@
                         <li class="entry">
                             <span class="idx">03</span>
                             <div class="entry-body">
-                                <div class="entry-title"><h3>Unified Agent Protocol</h3><span class="meta">Protocol</span></div>
-                                <div class="tech">Python · MCP · A2A · OpenTelemetry</div>
+                                <div class="entry-title"><h3>AgentOptimize</h3><span class="meta">Production AI</span></div>
+                                <div class="tech">Python · OpenTelemetry · React</div>
                                 <p>
-                                    A governance layer over agent infrastructure rather than a replacement for it. UAP wraps MCP
-                                    tools, remote A2A agents, and OpenAPI operations as policy-aware capability cards, adding policy
-                                    enforcement, context budgeting, provenance records, and a typed task lifecycle to whatever stack
-                                    is already in place.
+                                    Reads OpenTelemetry traces to identify waste across model calls, context, retries, tools, and
+                                    topology; validates lower-cost configurations against historical workloads before deployment,
+                                    with quality checks and a canary lifecycle.
                                 </p>
                                 <div class="entry-links">
-                                    <a class="lnk" href="https://github.com/dheeraj7000/unified-agent-protocol" target="_blank" rel="noopener">Source<span class="ext" aria-hidden="true">↗</span></a>
+                                    <a class="lnk" href="https://github.com/dheeraj7000/agent-optimize" target="_blank" rel="noopener">Source<span class="ext" aria-hidden="true">↗</span></a>
                                 </div>
                             </div>
                         </li>
@@ -665,16 +747,15 @@
                         <li class="entry">
                             <span class="idx">04</span>
                             <div class="entry-body">
-                                <div class="entry-title"><h3>Agent Control Plane</h3><span class="meta">Infrastructure</span></div>
-                                <div class="tech">Go · Postgres · NATS · OpenTelemetry</div>
+                                <div class="entry-title"><h3>Forge Robotics Reliability Platform</h3><span class="meta">Validation · rollout</span></div>
+                                <div class="tech">Python · MuJoCo · PyTorch · ONNX</div>
                                 <p>
-                                    Open-source control plane for managing, securing, observing, and orchestrating AI agents across
-                                    MCP and non-MCP providers. Built around the Execution — a running instance of a Workflow template —
-                                    with an immutable workflow aggregate, cycle detection over the step graph via Kahn's algorithm,
-                                    and a single dependency-injection composition root.
+                                    A reproducible path from simulated task runs to policy validation: telemetry replay, fault
+                                    injection, regression gates, model versioning, edge packaging, and staged fleet rollout.
+                                    The current hardware adapter is simulated; physical robot deployment is not implemented.
                                 </p>
                                 <div class="entry-links">
-                                    <a class="lnk" href="https://github.com/dheeraj7000/control-plane" target="_blank" rel="noopener">Source<span class="ext" aria-hidden="true">↗</span></a>
+                                    <a class="lnk" href="https://github.com/dheeraj7000/forge-robotics-platform" target="_blank" rel="noopener">Source<span class="ext" aria-hidden="true">↗</span></a>
                                 </div>
                             </div>
                         </li>
@@ -780,7 +861,7 @@
 
                 <section id="open-source">
                     <div class="section-head">
-                        <span class="num">03</span><h2>Open Source</h2>
+                        <span class="num">04</span><h2>Open Source</h2>
                         <span class="count">2 contributions</span>
                     </div>
                     <ul class="manifest">
@@ -818,7 +899,7 @@
 
                 <section id="publications">
                     <div class="section-head">
-                        <span class="num">04</span><h2>Publications</h2>
+                        <span class="num">05</span><h2>Publications</h2>
                         <span class="count">3 papers</span>
                     </div>
                     <ul class="manifest">
@@ -909,6 +990,116 @@
             sections.forEach(function (s) { observer.observe(s); });
             window.addEventListener('scroll', setActive, { passive: true });
             setActive();
+        })();
+
+        (function () {
+            var list = document.getElementById('recent-repos');
+            var status = document.getElementById('repo-status');
+            var highlights = {
+                'graph-based-fraud-detection': {
+                    title: 'Graph-based fraud detection',
+                    description: 'Transaction-risk modeling with temporal and account-graph features; an interactive Streamlit results explorer.'
+                },
+                'trusted-ai': {
+                    title: 'AgentProof',
+                    description: 'Policy checks and tamper-evident proof receipts for AI-agent actions.'
+                },
+                'caliber': {
+                    title: 'Caliber',
+                    description: 'Evaluation contracts and calibrated decision-model experiments for machine-facing decisions.'
+                },
+                'detect-unsafe-agent-trajectories': {
+                    title: 'GraphGuard',
+                    description: 'Research testbed for early warning of unsafe long-horizon agent behavior from partial execution graphs.'
+                },
+                'box-code': {
+                    title: 'Box-Code',
+                    description: 'A sandboxed software-engineering agent experiment.'
+                }
+            };
+
+            if (!list || !status) return;
+
+            function makeEntry(repo, index) {
+                var highlight = highlights[repo.name];
+                var item = document.createElement('li');
+                var number = document.createElement('span');
+                var body = document.createElement('div');
+                var titleLine = document.createElement('div');
+                var title = document.createElement('h3');
+                var language = document.createElement('span');
+                var description = document.createElement('p');
+                var links = document.createElement('div');
+                var link = document.createElement('a');
+                var updated = document.createElement('span');
+                var repoUrl;
+
+                try {
+                    repoUrl = new URL(repo.html_url);
+                } catch (error) {
+                    return null;
+                }
+                if (repoUrl.origin !== 'https://github.com') return null;
+
+                item.className = 'entry';
+                number.className = 'idx';
+                number.textContent = String(index + 1).padStart(2, '0');
+                body.className = 'entry-body';
+                titleLine.className = 'entry-title';
+                title.textContent = highlight ? highlight.title : repo.name;
+                language.className = 'meta';
+                language.textContent = repo.language || 'Project';
+                description.textContent = repo.description || (highlight && highlight.description) || 'Open the repository for project details.';
+                links.className = 'entry-links';
+                link.className = 'lnk';
+                link.href = repoUrl.href;
+                link.target = '_blank';
+                link.rel = 'noopener';
+                link.textContent = 'Repository';
+                updated.className = 'repo-updated';
+                updated.textContent = 'PUSHED ' + new Intl.DateTimeFormat('en', {
+                    month: 'short',
+                    day: 'numeric',
+                    year: 'numeric',
+                    timeZone: 'UTC'
+                }).format(new Date(repo.pushed_at)).toUpperCase();
+
+                titleLine.appendChild(title);
+                titleLine.appendChild(language);
+                body.appendChild(titleLine);
+                body.appendChild(description);
+                links.appendChild(link);
+                body.appendChild(links);
+                item.appendChild(number);
+                item.appendChild(body);
+                item.appendChild(updated);
+                return item;
+            }
+
+            fetch('https://api.github.com/users/dheeraj7000/repos?per_page=100&sort=updated', {
+                headers: { Accept: 'application/vnd.github+json' }
+            })
+                .then(function (response) {
+                    if (!response.ok) throw new Error('GitHub API returned ' + response.status);
+                    return response.json();
+                })
+                .then(function (repositories) {
+                    if (!Array.isArray(repositories)) throw new Error('Unexpected GitHub response');
+                    var recent = repositories
+                        .filter(function (repo) {
+                            return repo && !repo.fork && !repo.archived && repo.pushed_at &&
+                                repo.name !== 'dheeraj7000' && repo.name !== 'dheeraj7000.github.io';
+                        })
+                        .sort(function (a, b) { return Date.parse(b.pushed_at) - Date.parse(a.pushed_at); })
+                        .slice(0, 5);
+                    var entries = recent.map(makeEntry).filter(Boolean);
+                    if (!entries.length) throw new Error('No public project repositories found');
+                    list.replaceChildren.apply(list, entries);
+                    status.textContent = 'Refreshed from GitHub · most recently pushed public projects.';
+                })
+                .catch(function () {
+                    status.textContent = 'Live refresh unavailable — showing the last published repository snapshot. See GitHub for current activity.';
+                });
         })();
     </script>
 </body>
